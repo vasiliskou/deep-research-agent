@@ -1,0 +1,5 @@
+openai_model: gpt-4o-mini
+max_clarification_questions: 2
+maximum_searches: 3
+sender_email:  # put your verified sender here
+receiver_email:  # put your recipient here
